@@ -1,0 +1,6 @@
+1. Cloud Computing
+Cloud computing allows us to store and access data and services over the internet instead of relying only on our own computer.
+2. Database Management System (DBMS)
+A DBMS is software that helps us store, organize, manage and retrieve data.
+3. Computer Networks
+A computer network is a group of connected computers that share information and resources.
